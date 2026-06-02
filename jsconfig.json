@@ -1,0 +1,10 @@
+// jsconfig.json — IDE path alias support for @/ imports
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": ["src"]
+}
